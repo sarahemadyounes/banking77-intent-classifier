@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.7347560975609756,
+  "macro_precision": 0.7282163394398582,
+  "macro_recall": 0.6960499680768222,
+  "macro_f1": 0.6702820490834761,
+  "model_size_mb": 91.602155,
+  "parameters": 22717836,
+  "training_runtime_seconds": 21.1282,
+  "training_device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "max_epochs": 8,
+  "epochs_completed": 8.0,
+  "best_checkpoint": "checkpoints_minilm_banking77_12_8ep\\checkpoint-656",
+  "seed": 42,
+  "learning_rate": 2e-05,
+  "batch_size": 16,
+  "pretrained_model": "nreimers/MiniLM-L6-H384-uncased",
+  "pretrained_revision": "3276f0fac9d818781d7a1327b3ff818fc4e643c0"
+}

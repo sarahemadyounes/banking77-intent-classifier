@@ -1,0 +1,6 @@
+# Keep archived bytes and verification hashes stable across platforms.
+docs/test/model_comparison.csv -text
+docs/final_selection.json -text
+docs/quantization_results.json -text
+api/app.py text eol=lf
+notebooks/*.ipynb text eol=lf

@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.6707317073170732,
+  "macro_precision": 0.6352122807086041,
+  "macro_recall": 0.6315872402767049,
+  "macro_f1": 0.5913282804334768,
+  "model_size_mb": 54.950347,
+  "parameters": 13551884,
+  "training_runtime_seconds": 24.7573,
+  "training_device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "max_epochs": 8,
+  "epochs_completed": 8.0,
+  "best_checkpoint": "checkpoints_electra_banking77_12_8ep\\checkpoint-656",
+  "seed": 42,
+  "learning_rate": 2e-05,
+  "batch_size": 16,
+  "pretrained_model": "google/electra-small-discriminator",
+  "pretrained_revision": "fa8239aadc095e9164941d05878b98afe9b953c3"
+}

@@ -1,0 +1,56 @@
+{
+  "shared_split_sha256": "ef7cb2a3fd74b775ed33e47e3b061572d83a473b703aae8fd6addbec93184b4c",
+  "models": {
+    "bert": {
+      "archive": "models/bert_base_banking77_12_8ep.zip",
+      "sha256": "843ac2a13b4219fea88ffd45b4571175919dcb7bbf28fcd549624e26b6cb1015"
+    },
+    "distilbert": {
+      "archive": "models/distilbert_banking77_12_8ep.zip",
+      "sha256": "2d7073453b691e37f9326e39cd5a8df61f9511adb7bd9b15e165a87635cc59b6"
+    },
+    "roberta": {
+      "archive": "models/roberta_banking77_12_8ep_lr3em05.zip",
+      "sha256": "06b9683d6160f6a6431b59a2f52f2cfee773bdf3091f288342ae93c4aed01fde"
+    },
+    "electra": {
+      "archive": "models/electra_banking77_12_8ep.zip",
+      "sha256": "66c42ff4b96c3f701000010c767aceadd248abdaaffb687acd9d45dc9cb9a79b"
+    },
+    "deberta": {
+      "archive": "models/deberta_banking77_12_8ep.zip",
+      "sha256": "e2830d7b667de2ac5fd206bfa78d3fe35e2cdce8e14eda71ec212a7cb935b363"
+    },
+    "minilm": {
+      "archive": "models/minilm_banking77_12_8ep.zip",
+      "sha256": "56ff5b36bf3da5bcb8956962ce535143f9c81fa72e060bd14f5f7aea26a324ab"
+    }
+  },
+  "default_macro_f1": {
+    "bert": 0.9447004459814007,
+    "distilbert": 0.9412422119754402,
+    "roberta": 0.9533373648186331,
+    "electra": 0.5913282804334768,
+    "deberta": 0.9320417293746596,
+    "minilm": 0.6702820490834761
+  },
+  "learning_rate_trial": {
+    "model": "roberta",
+    "default_rate": 2e-05,
+    "trial_rate": 3e-05,
+    "trial_macro_f1": 0.9585697240417256,
+    "selected_trial": true
+  },
+  "baseline_validation": {
+    "keep": {
+      "accuracy": 0.9085365853658537,
+      "macro_f1": 0.9076975114949336
+    },
+    "filter": {
+      "accuracy": 0.9207317073170732,
+      "macro_f1": 0.9208988485508781
+    }
+  },
+  "selected_baseline_stop_words": "english",
+  "validation_winner": "roberta"
+}

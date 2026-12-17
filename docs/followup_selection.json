@@ -1,0 +1,81 @@
+{
+  "shared_split_sha256": "ef7cb2a3fd74b775ed33e47e3b061572d83a473b703aae8fd6addbec93184b4c",
+  "models": {
+    "bert": {
+      "archive": "models/bert_base_banking77_12_8ep.zip",
+      "sha256": "843ac2a13b4219fea88ffd45b4571175919dcb7bbf28fcd549624e26b6cb1015"
+    },
+    "distilbert": {
+      "archive": "models/distilbert_banking77_12_8ep.zip",
+      "sha256": "2d7073453b691e37f9326e39cd5a8df61f9511adb7bd9b15e165a87635cc59b6"
+    },
+    "roberta": {
+      "archive": "models/roberta_banking77_12_8ep_lr3em05.zip",
+      "sha256": "06b9683d6160f6a6431b59a2f52f2cfee773bdf3091f288342ae93c4aed01fde"
+    },
+    "electra": {
+      "archive": "models/electra_banking77_12_8ep_lr1em04.zip",
+      "sha256": "f71865c49545ad9025b7fa6a8269a377020920abfffbd27cc0424a8ca8cb21fc"
+    },
+    "deberta": {
+      "archive": "models/deberta_banking77_12_8ep.zip",
+      "sha256": "e2830d7b667de2ac5fd206bfa78d3fe35e2cdce8e14eda71ec212a7cb935b363"
+    },
+    "minilm": {
+      "archive": "models/minilm_banking77_12_8ep_lr1em04.zip",
+      "sha256": "e9c86d338004e7610316aec2a1c28ac7c7c7c419506d38bffe63ddad1fee1bde"
+    }
+  },
+  "default_macro_f1": {
+    "bert": 0.9447004459814007,
+    "distilbert": 0.9412422119754402,
+    "roberta": 0.9533373648186331,
+    "electra": 0.5913282804334768,
+    "deberta": 0.9320417293746596,
+    "minilm": 0.6702820490834761
+  },
+  "learning_rate_trial": {
+    "model": "roberta",
+    "default_rate": 2e-05,
+    "trial_rate": 3e-05,
+    "trial_macro_f1": 0.9585697240417256,
+    "selected_trial": true
+  },
+  "baseline_validation": {
+    "keep": {
+      "accuracy": 0.9085365853658537,
+      "macro_f1": 0.9076975114949336
+    },
+    "filter": {
+      "accuracy": 0.9207317073170732,
+      "macro_f1": 0.9208988485508781
+    }
+  },
+  "selected_baseline_stop_words": "english",
+  "validation_winner": "roberta",
+  "evaluation_phase": "followup_after_first_test",
+  "original_selection_sha256": "c37533e4d1dd31e4211f27133f7944512cbff860fabc2800ace4b09306c84478",
+  "original_test_csv_sha256": "05efe1916bbb94a3fa137bb5bb43007249b40739347f0c501281e0039cda8e5d",
+  "followup_trials": {
+    "electra": {
+      "default_rate": 2e-05,
+      "trial_rate": 0.0001,
+      "default_macro_f1": 0.5913282804334768,
+      "trial_macro_f1": 0.9353929095084852,
+      "trial_accuracy": 0.9359756097560976,
+      "trial_epochs_completed": 7.0,
+      "trial_checkpoint": "checkpoints_electra_banking77_12_8ep_lr1em04\\checkpoint-410",
+      "selected_trial": true
+    },
+    "minilm": {
+      "default_rate": 2e-05,
+      "trial_rate": 0.0001,
+      "default_macro_f1": 0.6702820490834761,
+      "trial_macro_f1": 0.9492869406958988,
+      "trial_accuracy": 0.9512195121951219,
+      "trial_epochs_completed": 8.0,
+      "trial_checkpoint": "checkpoints_minilm_banking77_12_8ep_lr1em04\\checkpoint-574",
+      "selected_trial": true
+    }
+  }
+}

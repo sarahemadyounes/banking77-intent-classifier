@@ -1,0 +1,186 @@
+{
+  "recorded_at_utc": "2026-12-09T22:27:21+00:00",
+  "system": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD Ryzen 7 260 w/ Radeon 780M Graphics        ",
+  "torch": "2.9.1+cpu",
+  "transformers": "5.24.1",
+  "power": {
+    "ac_connected": true,
+    "scheme": "Performance"
+  },
+  "split": "validation",
+  "shared_split_sha256": "ef7cb2a3fd74b775ed33e47e3b061572d83a473b703aae8fd6addbec93184b4c",
+  "samples": 64,
+  "sample_seed": 42,
+  "sample_indices": [
+    327,
+    57,
+    12,
+    140,
+    125,
+    114,
+    71,
+    52,
+    279,
+    44,
+    302,
+    216,
+    16,
+    15,
+    47,
+    111,
+    119,
+    258,
+    308,
+    13,
+    287,
+    101,
+    214,
+    112,
+    229,
+    301,
+    142,
+    3,
+    81,
+    174,
+    79,
+    110,
+    172,
+    194,
+    49,
+    183,
+    176,
+    309,
+    135,
+    22,
+    235,
+    274,
+    63,
+    193,
+    40,
+    282,
+    150,
+    321,
+    316,
+    185,
+    295,
+    98,
+    35,
+    23,
+    116,
+    148,
+    51,
+    232,
+    325,
+    186,
+    83,
+    189,
+    181,
+    107
+  ],
+  "rounds": 5,
+  "cpu_threads": 1,
+  "includes_tokenization": true,
+  "archive_sha256": {
+    "Bert-base": "843ac2a13b4219fea88ffd45b4571175919dcb7bbf28fcd549624e26b6cb1015",
+    "DistilBert": "2d7073453b691e37f9326e39cd5a8df61f9511adb7bd9b15e165a87635cc59b6",
+    "RoBERTa-base": "06b9683d6160f6a6431b59a2f52f2cfee773bdf3091f288342ae93c4aed01fde",
+    "ELECTRA-small": "f71865c49545ad9025b7fa6a8269a377020920abfffbd27cc0424a8ca8cb21fc",
+    "DeBERTa-v3-small": "e2830d7b667de2ac5fd206bfa78d3fe35e2cdce8e14eda71ec212a7cb935b363",
+    "MiniLM": "e9c86d338004e7610316aec2a1c28ac7c7c7c419506d38bffe63ddad1fee1bde"
+  },
+  "models": [
+    {
+      "model": "Bert-base",
+      "median_ms": 63.8689,
+      "min_round_median_ms": 58.13475,
+      "max_round_median_ms": 66.38204999999999,
+      "round_medians_ms": [
+        66.38204999999999,
+        64.35125,
+        59.0459,
+        63.8689,
+        58.13475
+      ]
+    },
+    {
+      "model": "DistilBert",
+      "median_ms": 30.837899999999998,
+      "min_round_median_ms": 28.38295,
+      "max_round_median_ms": 32.71765,
+      "round_medians_ms": [
+        32.71765,
+        29.37675,
+        28.38295,
+        30.837899999999998,
+        32.3799
+      ]
+    },
+    {
+      "model": "RoBERTa-base",
+      "median_ms": 62.80285,
+      "min_round_median_ms": 61.744200000000006,
+      "max_round_median_ms": 68.25565,
+      "round_medians_ms": [
+        64.2585,
+        68.25565,
+        62.80285,
+        61.99665,
+        61.744200000000006
+      ]
+    },
+    {
+      "model": "ELECTRA-small",
+      "median_ms": 11.760750000000002,
+      "min_round_median_ms": 10.33905,
+      "max_round_median_ms": 12.57865,
+      "round_medians_ms": [
+        11.181450000000002,
+        12.00085,
+        12.57865,
+        11.760750000000002,
+        10.33905
+      ]
+    },
+    {
+      "model": "DeBERTa-v3-small",
+      "median_ms": 99.21754999999999,
+      "min_round_median_ms": 96.86935,
+      "max_round_median_ms": 101.44845000000001,
+      "round_medians_ms": [
+        96.86935,
+        99.21754999999999,
+        101.13495,
+        96.95994999999999,
+        101.44845000000001
+      ]
+    },
+    {
+      "model": "MiniLM",
+      "median_ms": 10.02595,
+      "min_round_median_ms": 9.26525,
+      "max_round_median_ms": 10.890699999999999,
+      "round_medians_ms": [
+        10.62505,
+        9.38895,
+        10.890699999999999,
+        10.02595,
+        9.26525
+      ]
+    },
+    {
+      "model": "TF-IDF + Logistic Regression",
+      "median_ms": 0.30155,
+      "min_round_median_ms": 0.29935,
+      "max_round_median_ms": 0.3076,
+      "round_medians_ms": [
+        0.30725,
+        0.30035,
+        0.29935,
+        0.3076,
+        0.30155
+      ]
+    }
+  ],
+  "background_app_count_at_start": 0
+}

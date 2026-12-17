@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="paper" x2=".36" y2="1">
+      <stop stop-color="#fffefa"/>
+      <stop offset=".68" stop-color="#fff6e6"/>
+      <stop offset="1" stop-color="#eacb9d"/>
+    </linearGradient>
+    <linearGradient id="sides" x2=".85" y2=".7">
+      <stop stop-color="#9e4057"/>
+      <stop offset=".48" stop-color="#6b1e36"/>
+      <stop offset="1" stop-color="#481026"/>
+    </linearGradient>
+    <linearGradient id="fold" x2=".15" y2="1">
+      <stop stop-color="#91334c"/>
+      <stop offset="1" stop-color="#5a132c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".22" x2=".8" y2="1">
+      <stop stop-color="#edcc90"/>
+      <stop offset="1" stop-color="#bd8b49"/>
+    </linearGradient>
+    <path id="envelope" d="M38 92Q38 85 45 80L111 32Q119 26 127 32L193 80Q200 85 200 92V163Q200 176 187 176H51Q38 176 38 163Z"/>
+    <rect id="letter" x="56" y="38" width="126" height="112" rx="8"/>
+    <path id="bubble" d="M185 19H198A24 24 0 0 1 198 67H187L171 76L174 64A24 24 0 0 1 185 19Z"/>
+    <path id="column" d="M-4 0H4L3 3V20L4 22H-4L-3 20V3Z"/>
+  </defs>
+  <g transform="rotate(-7 119 105)">
+    <g stroke="#fffdfa" stroke-width="13" fill="#fffdfa">
+      <use href="#envelope"/>
+      <use href="#letter"/>
+    </g>
+    <use href="#envelope" fill="#501128" stroke="#501128" stroke-width="2"/>
+    <use href="#letter" fill="url(#paper)" stroke="#bd945f" stroke-width="2"/>
+    <rect x="62" y="44" width="114" height="100" rx="4" stroke="#e9d1ac"/>
+    <g fill="#611b32">
+      <path d="M87 73L119 54L151 73Z" stroke="#611b32" stroke-width="3"/>
+      <circle cx="119" cy="66" r="4" fill="#edcc90"/>
+      <path d="M89 79H149M91 107H147M86 113H152" stroke="#611b32" stroke-width="3.6"/>
+      <use href="#column" x="96.5" y="82"/>
+      <use href="#column" x="111.5" y="82"/>
+      <use href="#column" x="126.5" y="82"/>
+      <use href="#column" x="141.5" y="82"/>
+    </g>
+    <path d="M38 91Q38 87 42 89L119 137L196 89Q200 87 200 91V163Q200 176 187 176H51Q38 176 38 163Z" fill="url(#sides)" stroke="#501128" stroke-width="2"/>
+    <path d="M44 94L107 133M194 94L131 133" stroke="#ebbd83" stroke-width="1.8"/>
+    <path d="M41 172L110 128Q119 122 128 128L197 172Q193 176 187 176H51Q45 176 41 172Z" fill="url(#fold)" stroke="#541328" stroke-width="2"/>
+    <path d="M45 170L111 129Q119 124 127 129L193 170" stroke="#e2b579" stroke-width="2"/>
+  </g>
+  <g transform="rotate(8 191 43)">
+    <use href="#bubble" fill="#fffdfa" stroke="#fffdfa" stroke-width="12"/>
+    <use href="#bubble" fill="url(#gold)" stroke="#ac7c3e" stroke-width="2"/>
+    <g fill="#501128">
+      <circle cx="178" cy="43" r="3.6"/>
+      <circle cx="191.5" cy="43" r="3.6"/>
+      <circle cx="205" cy="43" r="3.6"/>
+    </g>
+  </g>
+  <path d="M30 40L38 51M16 56L29 61M14 76L26 74" stroke="#b38a4e" stroke-width="4"/>
+</svg>

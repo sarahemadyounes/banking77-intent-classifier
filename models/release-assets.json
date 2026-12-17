@@ -1,0 +1,65 @@
+{
+  "bert_base_banking77_12_8ep.zip": [
+    {
+      "name": "bert_base_banking77_12_8ep.zip.part01",
+      "bytes": 146800640,
+      "sha256": "ae9e2f082cc07990831fda5fdb15deda5301712f1c2076a664924d128d1fcf4c"
+    },
+    {
+      "name": "bert_base_banking77_12_8ep.zip.part02",
+      "bytes": 146800640,
+      "sha256": "a670b02f69ded5dd1bca6cb9a87496bec491b879b78ba6169a618a5262485a28"
+    },
+    {
+      "name": "bert_base_banking77_12_8ep.zip.part03",
+      "bytes": 112388431,
+      "sha256": "a6f7794301c419d0f4bff39460c5f804950701f68ec79111cf5298582ca64400"
+    }
+  ],
+  "deberta_banking77_12_8ep.zip": [
+    {
+      "name": "deberta_banking77_12_8ep.zip.part01",
+      "bytes": 146800640,
+      "sha256": "c093da4d1dae44eb364a1cd16e2c5812e963c2670cd5410576076824e5133234"
+    },
+    {
+      "name": "deberta_banking77_12_8ep.zip.part02",
+      "bytes": 146800640,
+      "sha256": "75f3f2e27302e0786a7e22e3de7cdbaf3741731970fe12c177364e4b4fe960ae"
+    },
+    {
+      "name": "deberta_banking77_12_8ep.zip.part03",
+      "bytes": 98248642,
+      "sha256": "424d1c24ab9c681288f8cea9333274521ebd294d735fd4b953e3784c03c83bf2"
+    }
+  ],
+  "roberta_banking77_12_8ep_lr3em05.zip": [
+    {
+      "name": "roberta_banking77_12_8ep_lr3em05.zip.part01",
+      "bytes": 146800640,
+      "sha256": "e19174b066275c1d05ace563bc3f9b81ba705b880ed3cead4209ff90b5d0516b"
+    },
+    {
+      "name": "roberta_banking77_12_8ep_lr3em05.zip.part02",
+      "bytes": 146800640,
+      "sha256": "df26631f7896aed0b3cc6a7a878823491f2a86cb24dc467fe027926f239e429f"
+    },
+    {
+      "name": "roberta_banking77_12_8ep_lr3em05.zip.part03",
+      "bytes": 119289662,
+      "sha256": "6be81bc8484844ddb89ffbd66bba319f75ba7791390b46c82e1c11bcb9cb011b"
+    }
+  ],
+  "distilbert_banking77_12_8ep.zip": [
+    {
+      "name": "distilbert_banking77_12_8ep.zip.part01",
+      "bytes": 146800640,
+      "sha256": "505c22d6c80ffff06f5834d41ad98fd3a9ce9763158668cad1a86294421431e5"
+    },
+    {
+      "name": "distilbert_banking77_12_8ep.zip.part02",
+      "bytes": 100590158,
+      "sha256": "9fdc7346c5124e794dcae66b89dddabb72f5bb4294c60ab18a581db45df43ecd"
+    }
+  ]
+}

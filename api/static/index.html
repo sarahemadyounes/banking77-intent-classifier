@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#501128">
+  <title>Banking Intent Classification | DSC 311</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css?v=35">
+  <script src="/static/app.js?v=8" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Banking Intent Classification home">
+        <img class="bank-logo" src="/static/banque-misr-wordmark.png?v=2" alt="Banque Misr logo" width="285" height="141">
+        <span class="brand-title">Banking Intent Classification</span>
+      </a>
+      <a class="docs-link" href="/docs" target="_blank" rel="noopener">API docs <span aria-hidden="true">&#8599;</span></a>
+    </div>
+  </header>
+  <main class="workspace">
+    <section class="hero" aria-labelledby="page-title">
+      <img class="hero-image" src="/static/banque-misr-borg-el-arab-clear.png" width="1672" height="941"
+           alt="The Banque Misr branch in Borg El Arab, Egypt" fetchpriority="high">
+      <div class="hero-copy">
+        <h1 id="page-title">&ldquo;Where&rsquo;s my card?&rdquo;</h1>
+        <p>Choose one of six models trained&nbsp;on Banking77 to see the predicted&nbsp;intent and confidence&nbsp;score.</p>
+      </div>
+      <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Banque_Misr.jpg" target="_blank" rel="noopener" title="Adapted from a photo by Abdelrhman 1990, CC BY-SA 3.0">Borg El Arab <span aria-hidden="true">&#8599;</span></a>
+    </section>
+    <div class="panels">
+      <form class="panel request-panel" id="request-form" novalidate>
+        <div class="panel-heading"><h2>Customer request</h2></div>
+        <div class="field-heading"><label for="request">Message</label><span id="length" class="count" aria-hidden="true">0 / 600</span></div>
+        <textarea id="request" name="request" maxlength="600" spellcheck="false" disabled aria-describedby="request-status"></textarea>
+        <details class="example-menu" id="example-menu">
+          <summary>Examples</summary>
+          <div class="example-grid">
+            <button type="button" class="example" data-text="My card still hasn't arrived." disabled>Card arrival</button>
+            <button type="button" class="example" data-text="How long is the wait for my card?" disabled>Card delivery estimate</button>
+            <button type="button" class="example" data-text="What do I do to activate my new card?" disabled>Activate my card</button>
+            <button type="button" class="example" data-text="I tried using my card, but it doesn't work." disabled>Card not working</button>
+            <button type="button" class="example" data-text="How do I report my card as lost or stolen?" disabled>Lost or stolen card</button>
+            <button type="button" class="example" data-text="How can I change my card PIN?" disabled>Change PIN</button>
+            <button type="button" class="example" data-text="What do I do to unblock my PIN?" disabled>PIN blocked</button>
+            <button type="button" class="example" data-text="Is it possible to cancel my transfer?" disabled>Cancel transfer</button>
+            <button type="button" class="example" data-text="Why is my bank transfer still pending?" disabled>Pending transfer</button>
+            <button type="button" class="example" data-text="I attempted a transfer, but it failed." disabled>Failed transfer</button>
+            <button type="button" class="example" data-text="Why didn't my transfer get to the recipient?" disabled>Transfer not received by recipient</button>
+            <button type="button" class="example" data-text="Why was I charged for transferring money?" disabled>Transfer fee charged</button>
+          </div>
+        </details>
+        <div class="form-divider"></div>
+        <label class="model-label" for="model">Model</label>
+        <div class="actions">
+          <div class="select-wrap"><select id="model" name="model" disabled><option>Loading models...</option></select></div>
+          <button class="predict" id="predict" type="submit" disabled><span id="predict-label">Predict intent</span> <span aria-hidden="true">&#8594;</span></button>
+        </div>
+        <div class="live-row">
+          <label class="live-control" for="live"><input type="checkbox" id="live" role="switch" disabled><span class="switch" aria-hidden="true"></span><span>Predict as I type</span></label>
+          <span class="mode-label" id="mode-label">Manual mode</span>
+        </div>
+        <p id="request-status" class="request-status" role="status" aria-live="polite"></p>
+      </form>
+      <section class="panel result-panel" aria-labelledby="result-title" id="result-panel" aria-busy="false">
+        <div class="panel-heading"><h2 id="result-title">Prediction</h2></div>
+        <div id="empty-state" class="empty-state" role="status" aria-live="polite">
+          <img class="request-sticker" src="/static/bank-message.svg" alt="" width="240" height="210" draggable="false">
+          <span class="visually-hidden" id="empty-message"></span>
+        </div>
+        <div id="result" hidden aria-live="polite">
+          <div class="result-card">
+            <h3 class="intent" id="intent"></h3>
+            <div class="confidence-label"><span>Confidence</span><strong id="confidence-text"></strong></div>
+            <meter id="confidence-meter" min="0" max="1" value="0" aria-label="Prediction confidence"></meter>
+          </div>
+          <section class="model-performance" id="model-performance" aria-labelledby="performance-title" hidden>
+            <h3 id="performance-title"></h3>
+            <dl class="performance-metrics">
+              <div><dt>Validation accuracy</dt><dd id="validation-accuracy"></dd></div>
+              <div><dt>Validation macro F1</dt><dd id="validation-f1"></dd></div>
+              <div><dt>Median CPU time</dt><dd id="median-cpu-time"></dd></div>
+              <div><dt>Model size</dt><dd id="model-size"></dd></div>
+            </dl>
+            <p>Accuracy and F1 use 328 validation requests. CPU time uses 64 of them on one thread.</p>
+          </section>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

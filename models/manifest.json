@@ -1,0 +1,71 @@
+{
+  "default_model": "bert-base",
+  "labels": [
+    "card_arrival",
+    "card_delivery_estimate",
+    "activate_my_card",
+    "card_not_working",
+    "lost_or_stolen_card",
+    "change_pin",
+    "pin_blocked",
+    "cancel_transfer",
+    "pending_transfer",
+    "failed_transfer",
+    "transfer_not_received_by_recipient",
+    "transfer_fee_charged"
+  ],
+  "models": [
+    {
+      "id": "bert-base",
+      "name": "Bert-base",
+      "archive": "bert_base_banking77_12_8ep.zip",
+      "sha256": "843ac2a13b4219fea88ffd45b4571175919dcb7bbf28fcd549624e26b6cb1015",
+      "pretrained_id": "google-bert/bert-base-uncased",
+      "pretrained_revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+    },
+    {
+      "id": "distilbert",
+      "name": "DistilBert",
+      "archive": "distilbert_banking77_12_8ep.zip",
+      "sha256": "2d7073453b691e37f9326e39cd5a8df61f9511adb7bd9b15e165a87635cc59b6",
+      "pretrained_id": "distilbert/distilbert-base-uncased",
+      "pretrained_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be"
+    },
+    {
+      "id": "roberta-base",
+      "name": "RoBERTa-base",
+      "archive": "roberta_banking77_12_8ep_lr3em05.zip",
+      "sha256": "06b9683d6160f6a6431b59a2f52f2cfee773bdf3091f288342ae93c4aed01fde",
+      "pretrained_id": "FacebookAI/roberta-base",
+      "pretrained_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b"
+    },
+    {
+      "id": "electra-small",
+      "name": "ELECTRA-small",
+      "archive": "electra_banking77_12_8ep_lr1em04.zip",
+      "sha256": "f71865c49545ad9025b7fa6a8269a377020920abfffbd27cc0424a8ca8cb21fc",
+      "pretrained_id": "google/electra-small-discriminator",
+      "pretrained_revision": "fa8239aadc095e9164941d05878b98afe9b953c3"
+    },
+    {
+      "id": "deberta-v3-small",
+      "name": "DeBERTa-v3-small",
+      "archive": "deberta_banking77_12_8ep.zip",
+      "sha256": "e2830d7b667de2ac5fd206bfa78d3fe35e2cdce8e14eda71ec212a7cb935b363",
+      "pretrained_id": "microsoft/deberta-v3-small",
+      "pretrained_revision": "a36c739020e01763fe789b4b85e2df55d6180012"
+    },
+    {
+      "id": "minilm",
+      "name": "MiniLM",
+      "archive": "minilm_banking77_12_8ep_lr1em04.zip",
+      "sha256": "e9c86d338004e7610316aec2a1c28ac7c7c7c419506d38bffe63ddad1fee1bde",
+      "pretrained_id": "nreimers/MiniLM-L6-H384-uncased",
+      "pretrained_revision": "3276f0fac9d818781d7a1327b3ff818fc4e643c0"
+    }
+  ],
+  "quantized_archive": {
+    "archive": "bert-base-int8.zip",
+    "sha256": "e82ef0672388a7dbe15d3fd58f1d42423f3bd34931a8cd369f3323f5151bfa97"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "split": "validation",
+  "examples": 328,
+  "latency_examples": 64,
+  "timing_rounds": 3,
+  "cpu_threads": 1,
+  "quantization_engine": "ONNX Runtime CPU",
+  "quantized_matmuls": 74,
+  "versions": [
+    {
+      "precision": "FP32",
+      "accuracy": 0.948170731707317,
+      "macro_f1": 0.9447004459814007,
+      "weights_mb": 438.178094,
+      "median_ms": 29.5355,
+      "round_medians_ms": [
+        29.5355,
+        37.484049999999996,
+        25.509149999999998
+      ]
+    },
+    {
+      "precision": "INT8",
+      "accuracy": 0.9390243902439024,
+      "macro_f1": 0.9346818809823142,
+      "weights_mb": 110.674663,
+      "median_ms": 12.24405,
+      "round_medians_ms": [
+        12.24405,
+        16.8323,
+        11.46685
+      ]
+    }
+  ]
+}
