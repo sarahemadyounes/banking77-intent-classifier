@@ -23,13 +23,13 @@ All models used the [same splits](data/banking77_12_splits.zip). A stratified sp
 ## Team Members & Roles
 
 | Name | Student ID | Assigned area |
-| --- | --- | --- |
-| Sarah Emad El-Deen | 931250655 | TF-IDF baseline, BERT-base, FastAPI, web interface, live prediction and INT8 |
-| Nada Shaban Rabie | 931230333 | Dataset preparation, splits, and MiniLM |
-| Malak Mohamed Abd-Alem | 931240369 | DistilBert training and validation |
-| Youssef Ashraf Samir | 931250618 | RoBERTa and the evaluation protocol |
-| Omar Mohamed El-Nabil | 931260042 | ELECTRA and its learning-rate experiment |
-| Kyrillos Milad Fahim | 931240270 | DeBERTa and LIME |
+| :---: | :---: | :---: |
+| Sarah&nbsp;Emad&nbsp;El&#8209;Deen | 931250655 | TF-IDF baseline, BERT-base, FastAPI,<br>web interface, live prediction and INT8 |
+| Nada&nbsp;Shaban&nbsp;Rabie | 931230333 | Dataset preparation, splits, and MiniLM |
+| Malak&nbsp;Mohamed&nbsp;Abd&#8209;Alem | 931240369 | DistilBert training and validation |
+| Youssef&nbsp;Ashraf&nbsp;Samir | 931250618 | RoBERTa and the evaluation protocol |
+| Omar&nbsp;Mohamed&nbsp;El&#8209;Nabil | 931260042 | ELECTRA and its learning-rate experiment |
+| Kyrillos&nbsp;Milad&nbsp;Fahim | 931240270 | DeBERTa and LIME |
 
 ## Setup & Installation
 
